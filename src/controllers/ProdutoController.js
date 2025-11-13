@@ -63,7 +63,7 @@ class ProdutoController {
     if (indexProdutoEncontrado !== -1) {
       produtos.splice(indexProdutoEncontrado, 1);
 
-      return res.status(204).json({
+      return res.status(200).json({
         message: "Produto deletado com sucesso",
         status: 200,
       }); 
